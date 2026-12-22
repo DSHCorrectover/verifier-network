@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product / data licensing
+    url: https://correctover.pages.dev
+    about: Buyers and licensing questions go here, not issues.
