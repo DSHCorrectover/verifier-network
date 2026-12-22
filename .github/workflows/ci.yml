@@ -1,0 +1,10 @@
+name: ci
+on: [push, workflow_dispatch]
+jobs:
+  catalog-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: set -euo pipefail
+      - name: artifact assertion
+        run: test -s README.md && test -s .github/ISSUE_TEMPLATE/verification-record.md
